@@ -1,0 +1,134 @@
+[
+  {
+    "id": 2111300,
+    "nome": "São Luís",
+    "lat": -2.5307,
+    "lon": -44.3068,
+    "indice_risco": 0.3,
+    "custo_atendimento": 2100.0,
+    "populacao": 1100000,
+    "ndvi_medio": 0.65,
+    "precipitacao_mm": 1800
+  },
+  {
+    "id": 2105302,
+    "nome": "Imperatriz",
+    "lat": -5.5261,
+    "lon": -47.4914,
+    "indice_risco": 0.65,
+    "custo_atendimento": 540.0,
+    "populacao": 260000,
+    "ndvi_medio": 0.42,
+    "precipitacao_mm": 1350
+  },
+  {
+    "id": 2111532,
+    "nome": "São Raimundo",
+    "lat": -5.8194,
+    "lon": -46.7011,
+    "indice_risco": 0.8,
+    "custo_atendimento": 210.0,
+    "populacao": 40000,
+    "ndvi_medio": 0.28,
+    "precipitacao_mm": 880
+  },
+  {
+    "id": 1721000,
+    "nome": "Palmas",
+    "lat": -10.1689,
+    "lon": -48.3317,
+    "indice_risco": 0.4,
+    "custo_atendimento": 980.0,
+    "populacao": 310000,
+    "ndvi_medio": 0.55,
+    "precipitacao_mm": 1600
+  },
+  {
+    "id": 1714203,
+    "nome": "Gurupi",
+    "lat": -11.7264,
+    "lon": -49.0658,
+    "indice_risco": 0.55,
+    "custo_atendimento": 420.0,
+    "populacao": 80000,
+    "ndvi_medio": 0.44,
+    "precipitacao_mm": 1420
+  },
+  {
+    "id": 1716505,
+    "nome": "Paraíso do TO",
+    "lat": -10.1733,
+    "lon": -48.8858,
+    "indice_risco": 0.72,
+    "custo_atendimento": 290.0,
+    "populacao": 50000,
+    "ndvi_medio": 0.33,
+    "precipitacao_mm": 1100
+  },
+  {
+    "id": 2207702,
+    "nome": "Teresina",
+    "lat": -5.092,
+    "lon": -42.8034,
+    "indice_risco": 0.35,
+    "custo_atendimento": 1350.0,
+    "populacao": 870000,
+    "ndvi_medio": 0.5,
+    "precipitacao_mm": 1200
+  },
+  {
+    "id": 2203909,
+    "nome": "Floriano",
+    "lat": -6.7667,
+    "lon": -43.0167,
+    "indice_risco": 0.68,
+    "custo_atendimento": 310.0,
+    "populacao": 58000,
+    "ndvi_medio": 0.31,
+    "precipitacao_mm": 920
+  },
+  {
+    "id": 2922250,
+    "nome": "Barreiras",
+    "lat": -12.15,
+    "lon": -44.9833,
+    "indice_risco": 0.85,
+    "custo_atendimento": 480.0,
+    "populacao": 160000,
+    "ndvi_medio": 0.22,
+    "precipitacao_mm": 780
+  },
+  {
+    "id": 2910727,
+    "nome": "Correntina",
+    "lat": -13.3381,
+    "lon": -44.6433,
+    "indice_risco": 0.9,
+    "custo_atendimento": 195.0,
+    "populacao": 33000,
+    "ndvi_medio": 0.18,
+    "precipitacao_mm": 650
+  },
+  {
+    "id": 2933307,
+    "nome": "Vitória da Conq.",
+    "lat": -14.8661,
+    "lon": -40.8444,
+    "indice_risco": 0.42,
+    "custo_atendimento": 770.0,
+    "populacao": 340000,
+    "ndvi_medio": 0.49,
+    "precipitacao_mm": 1050
+  },
+  {
+    "id": 2104701,
+    "nome": "Balsas",
+    "lat": -7.5328,
+    "lon": -46.0364,
+    "indice_risco": 0.77,
+    "custo_atendimento": 265.0,
+    "populacao": 83000,
+    "ndvi_medio": 0.25,
+    "precipitacao_mm": 830
+  }
+]

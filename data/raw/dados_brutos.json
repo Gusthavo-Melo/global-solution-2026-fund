@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "descricao": "Dados brutos ambientais — NDVI, pluviometria e malha viária (sintético)",
+    "fonte": "colecao_raw_sintetica",
+    "created_at": "2026-06-09"
+  },
+  "ndvi": [
+    { "municipio_id": 4314902, "municipio_nome": "Porto Alegre", "data": "2024-07-01", "ndvi": 0.42 },
+    { "municipio_id": 4307005, "municipio_nome": "Caxias do Sul", "data": "2024-07-01", "ndvi": 0.51 },
+    { "municipio_id": 1721000, "municipio_nome": "Palmas", "data": "2024-07-01", "ndvi": 0.55 },
+    { "municipio_id": 2111300, "municipio_nome": "São Luís", "data": "2024-07-01", "ndvi": 0.65 }
+  ],
+  "pluviometria": [
+    { "municipio_id": 4314902, "municipio_nome": "Porto Alegre", "periodo": "2024-01", "precipitacao_mm": 132.0 },
+    { "municipio_id": 4307005, "municipio_nome": "Caxias do Sul", "periodo": "2024-01", "precipitacao_mm": 174.0 },
+    { "municipio_id": 1721000, "municipio_nome": "Palmas", "periodo": "2024-01", "precipitacao_mm": 160.0 },
+    { "municipio_id": 2111300, "municipio_nome": "São Luís", "periodo": "2024-01", "precipitacao_mm": 180.0 }
+  ],
+  "malha_viaria": [
+    { "origem": 4314902, "destino": 4304606, "tipo_rota": "BR-116", "comprimento_km": 45.0 },
+    { "origem": 4314902, "destino": 4313409, "tipo_rota": "BR-116", "comprimento_km": 60.0 },
+    { "origem": 2111300, "destino": 2105302, "tipo_rota": "BR-010", "comprimento_km": 630.0 },
+    { "origem": 2105302, "destino": 2111532, "tipo_rota": "MA-122", "comprimento_km": 160.0 }
+  ]
+}

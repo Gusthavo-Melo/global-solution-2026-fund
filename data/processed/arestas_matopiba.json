@@ -1,0 +1,74 @@
+[
+  {
+    "origem": 2111300,
+    "destino": 2105302,
+    "peso_km": 630,
+    "tipo_rota": "BR-010"
+  },
+  {
+    "origem": 2105302,
+    "destino": 2111532,
+    "peso_km": 160,
+    "tipo_rota": "MA-122"
+  },
+  {
+    "origem": 2105302,
+    "destino": 1721000,
+    "peso_km": 580,
+    "tipo_rota": "TO-010"
+  },
+  {
+    "origem": 1721000,
+    "destino": 1714203,
+    "peso_km": 240,
+    "tipo_rota": "BR-153"
+  },
+  {
+    "origem": 1714203,
+    "destino": 1716505,
+    "peso_km": 90,
+    "tipo_rota": "BR-153"
+  },
+  {
+    "origem": 1716505,
+    "destino": 2203909,
+    "peso_km": 420,
+    "tipo_rota": "PI-113"
+  },
+  {
+    "origem": 2207702,
+    "destino": 2203909,
+    "peso_km": 240,
+    "tipo_rota": "BR-230"
+  },
+  {
+    "origem": 2203909,
+    "destino": 2104701,
+    "peso_km": 350,
+    "tipo_rota": "MA-006"
+  },
+  {
+    "origem": 2104701,
+    "destino": 2111532,
+    "peso_km": 280,
+    "tipo_rota": "MA-122"
+  },
+  {
+    "origem": 2203909,
+    "destino": 2922250,
+    "peso_km": 700,
+    "tipo_rota": "BR-135"
+  },
+  {
+    "origem": 2922250,
+    "destino": 2910727,
+    "peso_km": 310,
+    "tipo_rota": "BA-171"
+  },
+  {
+    "origem": 2922250,
+    "destino": 2933307,
+    "peso_km": 420,
+    "tipo_rota": "BR-116"
+  }
+]

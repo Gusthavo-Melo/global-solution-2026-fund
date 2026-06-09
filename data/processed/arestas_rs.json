@@ -1,0 +1,80 @@
+[
+  {
+    "origem": 4314902,
+    "destino": 4304606,
+    "peso_horas": 0.5,
+    "tipo_rota": "BR-116"
+  },
+  {
+    "origem": 4314902,
+    "destino": 4313409,
+    "peso_horas": 0.6,
+    "tipo_rota": "BR-116"
+  },
+  {
+    "origem": 4314902,
+    "destino": 4316808,
+    "peso_horas": 1.8,
+    "tipo_rota": "BR-116/BR-293"
+  },
+  {
+    "origem": 4314902,
+    "destino": 4307005,
+    "peso_horas": 1.7,
+    "tipo_rota": "BR-116"
+  },
+  {
+    "origem": 4313409,
+    "destino": 4301602,
+    "peso_horas": 0.8,
+    "tipo_rota": "RS-122"
+  },
+  {
+    "origem": 4313409,
+    "destino": 4312401,
+    "peso_horas": 0.4,
+    "tipo_rota": "RS-020"
+  },
+  {
+    "origem": 4312401,
+    "destino": 4310801,
+    "peso_horas": 0.5,
+    "tipo_rota": "BR-386"
+  },
+  {
+    "origem": 4310801,
+    "destino": 4314407,
+    "peso_horas": 1.2,
+    "tipo_rota": "BR-386"
+  },
+  {
+    "origem": 4307005,
+    "destino": 4301602,
+    "peso_horas": 0.9,
+    "tipo_rota": "RS-122"
+  },
+  {
+    "origem": 4316808,
+    "destino": 4317608,
+    "peso_horas": 0.7,
+    "tipo_rota": "BR-116"
+  },
+  {
+    "origem": 4300406,
+    "destino": 4314902,
+    "peso_horas": 3.5,
+    "tipo_rota": "BR-290"
+  },
+  {
+    "origem": 4303103,
+    "destino": 4304606,
+    "peso_horas": 0.2,
+    "tipo_rota": "RS-020"
+  },
+  {
+    "origem": 4303103,
+    "destino": 4312401,
+    "peso_horas": 0.6,
+    "tipo_rota": "RS-020"
+  }
+]
